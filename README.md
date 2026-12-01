@@ -60,8 +60,7 @@ I'm a computer engineering student focused on backend development, building REST
 ## Connect With Me
 
 - Email: sandeshkhatri456fd@gmail.com
-- LinkedIn: [add your LinkedIn URL here]
-- Portfolio: [add your portfolio URL here]
+- LinkedIn:https://www.linkedin.com/in/sandesh-khatri-260644453?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 ---
 
