@@ -1,4 +1,4 @@
-# Hi, I'm Sandesh Khatri
+# Hi, I'm Sandesh Khatri 👋
 
 **Computer Engineering Student | Aspiring Backend Engineer**
 
@@ -29,9 +29,11 @@ I'm a computer engineering student focused on backend development, building REST
 
 ## Currently Working On
 
-- Building a production-grade REST API (auth, PostgreSQL, Docker, tests)
+- Building REST APIs with authentication, PostgreSQL, Docker, and testing.
 - Daily backend learning log → [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
-- Strengthening CS fundamentals: data structures, system design basics
+- Strengthening CS fundamentals: data structures and system design basics.
+
+---
 
 ## Featured Projects
 
@@ -48,7 +50,7 @@ I'm a computer engineering student focused on backend development, building REST
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
-  <img src="https://streak-stats.demolab.com?user=sandeshkhatribct35&theme=tokyonight&hide_border=true" height="160" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=sandeshkhatribct35&theme=tokyonight&hide_border=true&date_format=j%20M%5B%2C%20Y%5D" height="160" alt="GitHub streak" />
 </p>
 
 <p align="center">
@@ -60,8 +62,8 @@ I'm a computer engineering student focused on backend development, building REST
 ## Connect With Me
 
 - Email: sandeshkhatri456fd@gmail.com
-- LinkedIn:https://www.linkedin.com/in/sandesh-khatri-260644453?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- LinkedIn: [Sandesh Khatri](https://www.linkedin.com/in/sandesh-khatri-260644453/)
 
 ---
 
-*"No zero days. Small commits, every day."*
+*"No zero days. Small commits, every day."* 🚀
