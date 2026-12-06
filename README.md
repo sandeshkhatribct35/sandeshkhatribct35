@@ -1,27 +1,28 @@
-# Hi, I'm Sandesh Khatri
+# Sandesh Khatri
 
-**Computer Engineering Student · Aspiring Backend Engineer**
+**Computer Engineering Student · Backend Engineer in Training**
 
-I build backend systems — REST APIs, databases, authentication, and deployment pipelines. Currently focused on writing clean, tested code and understanding how real systems are designed and shipped.
-
----
-
-### Currently Focusing On
-- Building production-style REST APIs with authentication, PostgreSQL, Docker, and testing
-- Daily backend learning log → [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
-- Strengthening data structures and system design fundamentals
+I design and build backend systems with a focus on clean REST APIs, data modeling, authentication, and reliable deployment. Currently deepening practical experience in system design, testing, and production-ready development practices.
 
 ---
 
-### Tech Stack
+### Current Focus
+- Building production-style REST APIs with authentication, PostgreSQL, Docker, and automated testing
+- Documenting daily backend progress → [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
+- Strengthening data structures and core system design principles
+
+---
+
+### Technical Skills
 
 **Languages & Frameworks**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
+![Clojure](https://img.shields.io/badge/Clojure-5881D8?style=for-the-badge&logo=clojure&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**Tools & Infrastructure**  
+**Infrastructure & Tools**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -30,18 +31,18 @@ I build backend systems — REST APIs, databases, authentication, and deployment
 
 ---
 
-### Featured Projects
+### Selected Projects
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| [AI Python Code Debugger](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger) | AI-assisted tool that helps identify and fix Python code issues | Python |
-| [Grocery Bud](https://github.com/sandeshkhatribct35/grocerybud-fullstack) | Full-stack grocery list manager with authentication | Django + React |
-| [Hozana Dance Studio](https://github.com/sandeshkhatribct35/HozanaDanceStudio) | Professional website for a dance studio | HTML / CSS / JS |
-| [Software Engineering Project](https://github.com/sandeshkhatribct35/Software-Engineering-Project) | Academic software engineering project | Python |
+| [AI Python Code Debugger](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger) | AI-assisted debugging tool that analyzes Python code and suggests fixes | Python |
+| [Grocery Bud](https://github.com/sandeshkhatribct35/grocerybud-fullstack) | Full-stack grocery management application with authentication and persistent storage | Django + React |
+| [Hozana Dance Studio](https://github.com/sandeshkhatribct35/HozanaDanceStudio) | Professional website built for a dance studio | HTML / CSS / JavaScript |
+| [Software Engineering Project](https://github.com/sandeshkhatribct35/Software-Engineering-Project) | Academic software engineering project focused on structured development practices | Python |
 
 ---
 
-### GitHub Stats
+### GitHub Activity
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
@@ -56,8 +57,8 @@ I build backend systems — REST APIs, databases, authentication, and deployment
 
 ### Connect
 
-- **Email**: sandeshkhatri456fd@gmail.com  
-- **LinkedIn**: [Sandesh Khatri](https://www.linkedin.com/in/sandesh-khatri-260644453/)
+- Email: [sandeshkhatri456fd@gmail.com](mailto:sandeshkhatri456fd@gmail.com)
+- LinkedIn: [Sandesh Khatri](https://www.linkedin.com/in/sandesh-khatri-260644453/)
 
 ---
 
