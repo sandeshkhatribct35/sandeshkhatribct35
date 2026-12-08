@@ -1,16 +1,14 @@
-\<h1 align="center">Hi, I'm Sandesh Khatri 👋\</h1>
+<div align="center">
 
-\<h3 align="center">Computer Engineering Student | Software Developer\</h3>
+# Sandesh Khatri
 
-\<p align="center">
-&#x20; Building software, understanding systems, and learning through engineering.
-\</p>
+### Computer Engineering Student · Software Developer
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/sandeshkhatribct35](https://github.com/sandeshkhatribct35)">GitHub\</a> ·
-&#x20; \<a href="[https://www.linkedin.com/in/sandesh-khatri-260644453/](https://www.linkedin.com/in/sandesh-khatri-260644453/)">LinkedIn\</a> ·
-&#x20; \<a href="mailto\:sandeshkhatri456fd\@gmail.com">Email\</a>
-\</p>
+Building practical software. Understanding systems. Growing as an engineer.
+
+[GitHub](https://github.com/sandeshkhatribct35) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/sandesh-khatri-260644453/) &nbsp;·&nbsp; [Email](mailto:sandeshkhatri456fd@gmail.com)
+
+</div>
 
 ---
 
@@ -18,62 +16,60 @@
 
 I'm a Computer Engineering student interested in software engineering, backend development, and building practical applications.
 
-I enjoy understanding how software works beneath the interface — from data modeling and API design to application architecture and system integration.
+I enjoy working beyond the user interface — understanding how APIs, databases, application architecture, and different components work together to build reliable software.
 
-My approach to development is centered around understanding problems, writing maintainable code, and learning the engineering principles behind the solutions.
+My current engineering interests include:
 
-Currently, I'm focused on:
-
-- Developing RESTful APIs and backend services.
-- Building and integrating full-stack applications.
-- Working with relational databases and data modeling.
-- Understanding authentication, application architecture, and testing.
-- Improving problem-solving, debugging, and software design skills.
-- Exploring Linux, Docker, and collaborative development workflows.
+- Backend development and RESTful API design
+- Full-stack application development
+- Database design and PostgreSQL
+- Authentication, testing, and application architecture
+- Linux, Docker, and collaborative development
+- Problem-solving and software engineering fundamentals
 
 ---
 
-## Technical Skills
+## Technical Stack
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,clojure](https://skillicons.dev/icons?i=python,js,clojure)" alt="Python, JavaScript, Clojure"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=python,js,clojure" alt="Python, JavaScript, Clojure"/>
+</p>
 
 **Frameworks & Web Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,fastapi,react,html,css](https://skillicons.dev/icons?i=django,fastapi,react,html,css)" alt="Django, FastAPI, React, HTML, CSS"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=django,fastapi,react,html,css" alt="Django, FastAPI, React, HTML, CSS"/>
+</p>
 
 **Databases & Infrastructure**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,docker,linux](https://skillicons.dev/icons?i=postgres,mysql,docker,linux)" alt="PostgreSQL, MySQL, Docker, Linux"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,docker,linux" alt="PostgreSQL, MySQL, Docker, Linux"/>
+</p>
 
 **Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman](https://skillicons.dev/icons?i=git,github,vscode,postman)" alt="Git, GitHub, VS Code, Postman"/>
-\</p>
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code, Postman"/>
+</p>
 
 ---
 
-## Selected Projects
+## Featured Projects
 
-### 01. Secondhand Inventory Platform
+### 01 · Secondhand Inventory Platform
 
 **Collaborative Full-Stack Development**
 
-A platform for managing secondhand computer acquisitions and inventory. Working on customer registration workflows, frontend development, API integration, and inventory management.
+A platform for managing secondhand computer acquisitions and inventory, including customer registration workflows, frontend development, API integration, and inventory management.
 
 `React` `JavaScript` `FastAPI` `PostgreSQL`
 
-[View Repository →](https://github.com/sandeshkhatribct35/secondhand-inventory)
+[Explore Repository →](https://github.com/sandeshkhatribct35/secondhand-inventory)
 
-### 02. Grocery Bud
+### 02 · Grocery Bud
 
 **Full-Stack Application**
 
@@ -81,19 +77,19 @@ A grocery management application exploring frontend-backend communication, authe
 
 `Django` `React`
 
-[View Repository →](https://github.com/sandeshkhatribct35/grocerybud-fullstack)
+[Explore Repository →](https://github.com/sandeshkhatribct35/grocerybud-fullstack)
 
-### 03. Clojure Internship Demos
+### 03 · Clojure Internship Demos
 
 **Backend Development**
 
-Practical backend development experiments involving HTTP routing, REST endpoints, server-side development, and functional programming concepts.
+Practical backend experiments involving HTTP routing, REST endpoints, server-side development, and functional programming.
 
 `Clojure` `HTTP` `REST APIs`
 
-[View Repository →](https://github.com/sandeshkhatribct35/clojure-internship-demos)
+[Explore Repository →](https://github.com/sandeshkhatribct35/clojure-internship-demos)
 
-### 04. AI Python Code Debugger
+### 04 · AI Python Code Debugger
 
 **Python Application**
 
@@ -101,60 +97,68 @@ An AI-assisted application exploring automated Python code analysis and debuggin
 
 `Python` `AI`
 
-[View Repository →](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger)
+[Explore Repository →](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger)
 
-### 05. Hozana Dance Studio
+### 05 · Hozana Dance Studio
 
-**Web Development**
+**Website Development**
 
 A website developed for a dance studio, focusing on frontend structure, styling, and interactive web elements.
 
 `HTML` `CSS` `JavaScript`
 
-[View Repository →](https://github.com/sandeshkhatribct35/HozanaDanceStudio)
+[Visit Live Website →](https://hozanadancestudio.com)  
+[Explore Repository →](https://github.com/sandeshkhatribct35/HozanaDanceStudio)
 
 ---
 
-## Current Learning Focus
+## Currently Learning
 
-I'm continuously working on strengthening my engineering fundamentals.
-
-| Area                | Focus                                               |
-| ------------------- | --------------------------------------------------- |
+| Area | Focus |
+|---|---|
 | Backend Engineering | REST APIs, authentication, application architecture |
-| Databases           | PostgreSQL, relational modeling, SQL                |
-| Programming         | Python, JavaScript, Clojure                         |
-| Frontend            | React, component architecture, API integration      |
-| Infrastructure      | Linux, Docker, Git                                  |
-| Computer Science    | Data Structures, Algorithms, System Design          |
+| Databases | PostgreSQL, relational modeling, SQL |
+| Programming | Python, JavaScript, Clojure |
+| Frontend | React, component architecture, API integration |
+| Infrastructure | Linux, Docker, Git |
+| Computer Science | Data Structures, Algorithms, System Design |
 
-**Learning in public:**
-[Backend Engineering Journey](https://github.com/sandeshkhatribct35/backend-journey)
+**Learning in public:** [Backend Engineering Journey](https://github.com/sandeshkhatribct35/backend-journey)
 
 ---
 
-## GitHub Statistics
+## GitHub Overview
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35\&show_icons=true\&hide_border=true\&theme=transparent)" alt="GitHub Statistics"/>   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35\&layout=compact\&hide_border=true\&theme=transparent)" alt="Most Used Languages"/> \</p>
+<div align="center">
 
-### Contribution Streak
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub Statistics"/>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=sandeshkhatribct35&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=sandeshkhatribct35\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak"/>
-\</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=tokyonight" alt="Most Used Languages"/>
+
+</div>
+
+## Contribution Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=sandeshkhatribct35&theme=tokyonight&hide_border=true" alt="Sandesh's GitHub Contribution Streak"/>
+
+</div>
 
 ---
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, learning from experienced engineers, and contributing to meaningful software projects.
+I'm interested in connecting with developers, learning from experienced engineers, and contributing to meaningful software projects.
 
-\<p>
-&#x20; \<a href="[https://github.com/sandeshkhatribct35](https://github.com/sandeshkhatribct35)">GitHub\</a> ·
-&#x20; \<a href="[https://www.linkedin.com/in/sandesh-khatri-260644453/](https://www.linkedin.com/in/sandesh-khatri-260644453/)">LinkedIn\</a> ·
-&#x20; \<a href="mailto\:sandeshkhatri456fd\@gmail.com">Email\</a>
-\</p>
+<div align="center">
 
-\<p align="center">
-&#x20; \<i>"Understand the problem. Engineer the solution. Keep improving."\</i>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeshkhatribct35)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-khatri-260644453/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeshkhatri456fd@gmail.com)
+
+<br/>
+
+*"Understand the problem. Engineer the solution. Keep improving."*
+
+</div>
