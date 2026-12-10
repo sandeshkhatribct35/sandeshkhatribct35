@@ -1,142 +1,64 @@
 <div align="center">
 
-# Sandesh Khatri
+# Hi, I'm Sandesh Khatri 👋
 
-**Computer Engineering Student | Aspiring Software Engineer**
+[![Typing SVG](https://demolab.com)](https://git.io)
 
-Interested in backend engineering, application development, and understanding how software works beyond the interface.
+Building reliable backend systems, REST APIs, and full-stack web applications—focused on how software works beneath the surface.
 
-[GitHub](https://github.com/sandeshkhatribct35) · [LinkedIn](https://www.linkedin.com/in/sandesh-khatri-260644453/) · [Email](mailto:sandeshkhatri456fd@gmail.com)
-
-</div>
-
----
-
-## About
-
-I'm a Computer Engineering student at Tribhuvan University, Nepal, interested in building software and understanding the engineering behind it.
-
-My primary interests are backend development, databases, API design, and full-stack application development.
-
-I enjoy exploring how different parts of an application work together — from frontend interactions and API communication to database operations and application architecture.
-
-Currently, I'm focusing on strengthening my programming fundamentals and gaining practical experience through collaborative projects and software development.
-
----
-
-## Technologies
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Clojure](https://img.shields.io/badge/Clojure-5881D8?style=flat-square&logo=clojure&logoColor=white)
-
-**Frameworks & Libraries**
-
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Databases & Tools**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## Selected Projects
-
-### 01. Secondhand Inventory Platform
-**Collaborative Software Development**
-
-A secondhand computer buyback and inventory management platform.
-
-Working on the frontend, customer registration workflows, API integration, and administrative interfaces while collaborating on backend development.
-
-`React` `JavaScript` `FastAPI` `PostgreSQL`
-
-[Repository](https://github.com/sandeshkhatribct35/secondhand-inventory)
-
-### 02. Grocery Bud
-**Full-Stack Web Application**
-
-A grocery management application built to explore frontend-backend communication, application structure, authentication, and persistent data.
-
-`Django` `React`
-
-[Repository](https://github.com/sandeshkhatribct35/grocerybud-fullstack)
-
-### 03. Clojure Internship Demos
-**Backend Development**
-
-A collection of practical experiments with Clojure, HTTP routing, REST endpoints, and server-side application development.
-
-`Clojure` `HTTP` `REST`
-
-[Repository](https://github.com/sandeshkhatribct35/clojure-internship-demos)
-
-### 04. AI Python Code Debugger
-**Python Application**
-
-An application exploring AI-assisted Python code analysis and automated debugging suggestions.
-
-`Python` `AI`
-
-[Repository](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger)
-
-### 05. Hozana Dance Studio
-**Website Development**
-
-A website developed for a dance studio, focusing on frontend development, responsive layouts, and interactive elements.
-
-`HTML` `CSS` `JavaScript`
-
-[Live Website](https://hozanadancestudio.com) · [Repository](https://github.com/sandeshkhatribct35/HozanaDanceStudio)
-
----
-
-## Currently Exploring
-
-- Backend application development and REST API design
-- PostgreSQL and relational database modeling
-- Authentication and application security
-- React component architecture and state management
-- Linux, Docker, and development workflows
-- Data Structures and Algorithms
-- Functional programming with Clojure
-
-I'm also documenting my backend learning journey:
-
-[Backend Engineering Journey](https://github.com/sandeshkhatribct35/backend-journey)
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&theme=transparent" alt="GitHub Statistics" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=transparent" alt="Most Used Languages" />
+[![GitHub](https://shields.io)](https://github.com/sandeshkhatribct35)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/sandesh-khatri-260644453/)
+[![Email](https://shields.io)](mailto:sandeshkhatri456fd@gmail.com)
 
 </div>
 
 ---
 
-## Connect
+### 👨‍💻 About Me
 
-I'm always interested in learning from other developers, exchanging ideas, and contributing to meaningful software projects.
+I'm a Computer Engineering student at **Tribhuvan University, Nepal**, passionate about backend architecture, relational databases, and full-stack development. I enjoy connecting every layer of an application—from clean frontend interfaces in **React** to resilient APIs in **FastAPI**, **Django**, and **Clojure**.
 
-- GitHub: [@sandeshkhatribct35](https://github.com/sandeshkhatribct35)
-- LinkedIn: [Sandesh Khatri](https://www.linkedin.com/in/sandesh-khatri-260644453/)
-- Email: [sandeshkhatri456fd@gmail.com](mailto:sandeshkhatri456fd@gmail.com)
+- 🔭 **Currently building:** Secondhand inventory & buyback management workflows
+- 🌱 **Deepening my skills in:** PostgreSQL modeling, application security, Docker, and functional programming
+- 📘 **Documenting my progress:** [Backend Engineering Journey](https://github.com/sandeshkhatribct35/backend-journey)
+
+---
+
+### 🛠️ Tech Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Clojure](https://img.shields.io/badge/Clojure-5881D8?style=flat-square&logo=clojure&logoColor=white) |
+| **Frameworks** | ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) |
+| **Databases & DevOps** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
+
+---
+
+### 🚀 Featured Projects
+
+| Project | Description | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Secondhand Inventory Platform** | Collaborative buyback & inventory system featuring customer registration workflows, REST APIs, and admin dashboards. | `React` `FastAPI` `PostgreSQL` | [Repo](https://github.com/sandeshkhatribct35/secondhand-inventory) |
+| **AI Python Code Debugger** | Developer tool leveraging AI to analyze Python scripts and generate automated debugging suggestions. | `Python` `AI` | [Repo](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger) |
+| **Grocery Bud** | Full-stack grocery management app exploring authentication, persistent storage, and client-server communication. | `Django` `React` | [Repo](https://github.com/sandeshkhatribct35/grocerybud-fullstack) |
+| **Clojure Internship Demos** | Practical server-side experiments covering HTTP routing, REST endpoints, and functional backend design. | `Clojure` `REST` | [Repo](https://github.com/sandeshkhatribct35/clojure-internship-demos) |
+| **Hozana Dance Studio** | Production responsive website built with clean layouts and interactive UI components. | `HTML` `CSS` `JavaScript` | [Live](https://hozanadancestudio.com) · [Repo](https://github.com/sandeshkhatribct35/HozanaDanceStudio) |
+
+---
+
+### 📊 GitHub Activity
 
 <div align="center">
+  <img height="165" src="https://vercel.app" alt="GitHub Stats" />
+  <img height="165" src="https://vercel.app" alt="Top Languages" />
+</div>
 
-*Learning by building. Improving through understanding.*
+<div align="center">
+  <img src="https://demolab.com" alt="GitHub Streak" />
+</div>
 
+---
+
+<div align="center">
+  <i>"Learning by building. Improving through understanding."</i>
 </div>
