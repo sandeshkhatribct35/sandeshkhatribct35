@@ -1,6 +1,56 @@
 <div align="center">
 
-# Hi, I'm Sandesh Khatri 👋
+# Hi, I'm Sandesh Khatri<div align="center">
+
+# Sandesh Khatri
+
+Computer Engineering student building backend systems and full-stack web apps.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sandeshkhatribct35)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-khatri-260644453/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sandeshkhatri456fd@gmail.com)
+
+</div>
+
+---
+
+### About
+
+Computer Engineering student at Tribhuvan University, Nepal. I work mostly on backend APIs and relational databases, and build the frontends to go with them when a project needs one.
+
+- Currently working on: a secondhand inventory and buyback management system (React + FastAPI + PostgreSQL)
+- Learning: PostgreSQL schema design, Docker, and some functional programming with Clojure
+- Notes on what I'm learning: [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
+
+---
+
+### Tech
+
+| | |
+| :--- | :--- |
+| **Languages** | Python, JavaScript, Clojure |
+| **Backend** | FastAPI, Django |
+| **Frontend** | React |
+| **Databases** | PostgreSQL, MySQL |
+| **Tools** | Docker, Git, Linux |
+
+---
+
+### Projects
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| [Secondhand Inventory Platform](https://github.com/sandeshkhatribct35/secondhand-inventory) | Buyback and inventory tracking app with customer registration and an admin dashboard | React, FastAPI, PostgreSQL |
+| [AI Python Code Debugger](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger) | Tool that uses an LLM to review Python scripts and suggest fixes | Python |
+| [Grocery Bud](https://github.com/sandeshkhatribct35/grocerybud-fullstack) | Grocery list app with auth and persistent storage, built to learn Django + React together | Django, React |
+| [Clojure Internship Demos](https://github.com/sandeshkhatribct35/clojure-internship-demos) | Small exercises in HTTP routing and REST endpoints in Clojure | Clojure |
+| [Hozana Dance Studio](https://hozanadancestudio.com) | A client website — static layout, no backend | HTML, CSS, JS |
+
+---
+
+<div align="center">
+<sub>Based in Nepal · Open to backend/full-stack internships</sub>
+</div> 👋
 
 [![Typing SVG](https://demolab.com)](https://git.io)
 
