@@ -1,28 +1,28 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:58A6FF&height=200&section=header&text=Sandesh%20Khatri&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Backend%20%26%20Full-Stack%20Developer&descAlignY=55&descSize=18" width="100%"/>
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+Python+%2B+FastAPI;Building+full-stack+apps+with+React;Learning+PostgreSQL+%26+Docker+in+depth" alt="Typing SVG" />
-
-# Sandesh Khatri
-
-Computer Engineering student building backend systems and full-stack web apps.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sandeshkhatribct35)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sandesh-khatri-260644453/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sandeshkhatri456fd@gmail.com)
 
+<img src="https://komarev.com/ghpvc/?username=sandeshkhatribct35&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS" alt="Profile views" />
+
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58A6FF&height=2&section=header" width="100%"/>
 
 ### About
 
 Computer Engineering student at Tribhuvan University, Nepal. I work mostly on backend APIs and relational databases, and build the frontends to go with them when a project needs one.
 
-- Currently working on: a secondhand inventory and buyback management system (React + FastAPI + PostgreSQL)
-- Learning: PostgreSQL schema design, Docker, and some functional programming with Clojure
-- Notes on what I'm learning: [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
+- 🔨 Currently working on: a secondhand inventory and buyback management system (React + FastAPI + PostgreSQL)
+- 📚 Learning: PostgreSQL schema design, Docker, and some functional programming with Clojure
+- 📝 Notes on what I'm learning: [backend-journey](https://github.com/sandeshkhatribct35/backend-journey)
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58A6FF&height=2&section=header" width="100%"/>
 
 ### Tech
 
@@ -41,7 +41,7 @@ Computer Engineering student at Tribhuvan University, Nepal. I work mostly on ba
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58A6FF&height=2&section=header" width="100%"/>
 
 ### GitHub Activity
 
@@ -50,7 +50,7 @@ Computer Engineering student at Tribhuvan University, Nepal. I work mostly on ba
 </div>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="GitHub Stats" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="38%" />
 </div>
 
@@ -58,7 +58,15 @@ Computer Engineering student at Tribhuvan University, Nepal. I work mostly on ba
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution Graph" width="90%" />
 </div>
 
----
+<div align="center">
+  <img src="https://github.com/sandeshkhatribct35/sandeshkhatribct35/blob/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="90%" />
+</div>
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sandeshkhatribct35&theme=tokyonight&no-frame=true&row=1&column=6&margin-w=10" alt="Trophies" width="90%" />
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:58A6FF&height=2&section=header" width="100%"/>
 
 ### Projects
 
@@ -70,8 +78,6 @@ Computer Engineering student at Tribhuvan University, Nepal. I work mostly on ba
 | [Clojure Internship Demos](https://github.com/sandeshkhatribct35/clojure-internship-demos) | Small exercises in HTTP routing and REST endpoints in Clojure | Clojure |
 | [Hozana Dance Studio](https://hozanadancestudio.com) | A client website — static layout, no backend | HTML, CSS, JS |
 
----
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=120&section=footer"/>
 
-<div align="center">
-<sub>Based in Nepal · Open to backend/full-stack internships</sub>
 </div>
