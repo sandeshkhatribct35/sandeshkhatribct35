@@ -1,54 +1,105 @@
 
-<div align="center">
+<h1 align="center">Hi, I'm Sandesh 👋</h1>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D17,50:142D46,100:2563EB&height=175&section=header&text=Sandesh%20Khatri&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20Student%20%7C%20Developer&descAlignY=60&descSize=16" width="100%" />
+<h3 align="center">
+  Computer Engineering Student | Software Developer
+</h3>
 
-<br/>
+<p align="center">
+  Building practical software, exploring backend engineering,
+  and learning something new every day.
+</p>
 
-<a href="https://github.com/sandeshkhatribct35"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/sandesh-khatri-260644453/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:sandeshkhatri456fd@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<p align="center">
+  <a href="https://github.com/sandeshkhatribct35">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-</div>
+---
 
-## 👋 About Me
+## About Me
 
-Hey! I'm Sandesh, a Computer Engineering student at Tribhuvan University, Nepal. I learn by building practical projects and figuring out how things work behind the scenes.
+I'm a Computer Engineering student interested in software development,
+backend engineering, and building useful applications.
 
-- 🔨 Currently building a secondhand laptop buyback and inventory management system
-- 🌱 Learning FastAPI, PostgreSQL, Docker, and Clojure
-- 💻 Exploring Python, JavaScript, and web development
-- 🧠 Interested in problem-solving and software engineering
+I enjoy understanding how systems work, designing APIs, working with
+databases, and solving problems through code.
 
-## 🛠️ Tech Stack
+- 🎓 Studying Computer Engineering at IOE, Tribhuvan University.
+- 💻 Interested in backend development and software engineering.
+- 🐍 Working with Python and exploring Django and FastAPI.
+- 🗄️ Interested in PostgreSQL and database design.
+- 🐧 Exploring Linux, Docker, and development workflows.
+- 🌱 Currently improving my frontend and backend engineering skills.
 
-<div align="center">
+---
 
-<img src="https://skillicons.dev/icons?i=python,js,clojure,django,fastapi,react,postgres,docker,git,linux&theme=dark" />
+## Tech Stack
 
-</div>
+**Languages**
 
-## 🚀 Projects
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,clojure,js,ts" />
+</p>
 
-| Project | Description |
-| :-- | :-- |
-| [Secondhand Inventory](https://github.com/sandeshkhatribct35/secondhand-inventory) | Laptop buyback and inventory management system |
-| [AI Python Debugger](https://github.com/sandeshkhatribct35/AI-project-python-code-debugger) | Experimenting with LLM-powered Python code debugging |
-| [Grocery Bud](https://github.com/sandeshkhatribct35/grocerybud-fullstack) | Full-stack grocery list application |
-| [Clojure Demos](https://github.com/sandeshkhatribct35/clojure-internship-demos) | Exploring HTTP routing and REST APIs with Clojure |
+**Frameworks & Tools**
 
-## 📊 GitHub Stats
+<p>
+  <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode" />
+</p>
 
-<div align="center">
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" width="60%" />
+## Selected Projects
 
-</div>
+### Secondhand Inventory
 
-<div align="center">
+A laptop and computer buyback management application focused on
+customer acquisition and inventory workflows.
 
-*Still learning. Still building. Always curious.*
+- Customer-facing device submission flow.
+- Frontend development with React and TypeScript.
+- API integration and backend collaboration.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:080D17&height=100&section=footer" width="100%" />
+**Technologies:** React · TypeScript · FastAPI · PostgreSQL
 
-</div>
+[View Repository](https://github.com/digitalpartnernp/secondhand-inventory)
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&rank_icon=github"
+    alt="Sandesh's GitHub statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true"
+    alt="Most used programming languages"
+  />
+</p>
+
+## Contribution Activity
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35&hide_border=true"
+    alt="GitHub contribution activity graph"
+  />
+</p>
+
+---
+
+<p align="center">
+  <i>Learning by building. Improving through consistency.</i>
+</p>
