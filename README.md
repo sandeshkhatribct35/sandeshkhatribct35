@@ -5,8 +5,7 @@
 </h3>
 
 <p align="center">
-  Building practical software, exploring backend engineering,<br>
-  and learning something new every day.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Building+practical+software;Exploring+backend+engineering;Learning+something+new+every+day" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -67,7 +66,7 @@ A laptop and computer buyback management application focused on customer acquisi
 
 ---
 
-## GitHub Statistics
+## GitHub Stats & Streaks
 
 <p align="center">
   <img
@@ -82,12 +81,29 @@ A laptop and computer buyback management application focused on customer acquisi
   />
 </p>
 
-## Contribution Activity
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=sandeshkhatribct35&theme=transparent&hide_border=true"
+    alt="GitHub Streak"
+  />
+</p>
+
+---
+
+## Contribution Graph
 
 <p align="center">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35&hide_border=true&theme=github"
     alt="GitHub contribution activity graph"
+  />
+</p>
+
+<!-- Snake Animation -->
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/sandeshkhatribct35/sandeshkhatribct35/output/github-contribution-grid-snake.svg"
+    alt="Snake animation"
   />
 </p>
 
