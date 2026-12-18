@@ -1,27 +1,27 @@
-<h1 align="center">Hi, I'm Sandesh</h1>
+\<h1 align="center">Hi, I'm Sandesh\</h1>
 
-<h3 align="center">
+\<h3 align="center">
 Computer Engineering Student | Software Developer
-</h3>
+\</h3>
 
-<p align="center">
+\<p align="center">
 Building practical software, exploring backend engineering, and developing solutions through hands-on experience.
-</p>
+\</p>
 
 ---
 
 ## About Me
 
-I'm a Computer Engineering student at IOE, Tribhuvan University, with an interest in software engineering and backend development.
+I'm a Computer Engineering student at IOE, Tribhuvan University, interested in software engineering and backend development.
 
-My interests include designing APIs, working with relational databases, understanding system architecture, and building reliable software for practical applications.
+I enjoy understanding how systems work, designing APIs, working with databases, and building software that solves practical problems.
 
 - Computer Engineering student at **IOE, Tribhuvan University**
 - Interested in backend engineering and software development
 - Working with **Python, Django, and FastAPI**
 - Exploring **PostgreSQL** and database design
-- Experienced with **Linux, Docker, and Git**
-- Continuously developing technical skills through practical projects
+- Working with **Linux, Docker, and Git**
+- Continuously improving through practical projects
 
 ---
 
@@ -29,15 +29,15 @@ My interests include designing APIs, working with relational databases, understa
 
 **Programming Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,java,clojure,js,ts" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,clojure,js,ts](https://skillicons.dev/icons?i=python,java,clojure,js,ts)" />
+\</p>
 
 **Frameworks, Databases & Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode](https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode)" />
+\</p>
 
 ---
 
@@ -57,23 +57,40 @@ A laptop and computer buyback management application designed to streamline cust
 
 ---
 
-## GitHub Statistics
+## GitHub Overview
 
-<p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&rank_icon=github&theme=transparent"
-    alt="GitHub Statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=transparent"
-    alt="Most Used Languages"
-  />
-</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   height="165"
+&#x20;   src="[https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&rank_icon=github&theme=transparent](https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35\&show_icons=true\&hide_border=true\&rank_icon=github\&theme=transparent)"
+&#x20;   alt="GitHub Statistics"
+&#x20; />
+&#x20; \<img
+&#x20;   height="165"
+&#x20;   src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=transparent](https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35\&layout=compact\&hide_border=true\&theme=transparent)"
+&#x20;   alt="Most Used Languages"
+&#x20; />
+\</p>
 
 ---
 
-<p align="center">
-  <i>Learning by building. Improving through consistency.</i>
-</p>
+## Contribution Streak
+
+\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=sandeshkhatribct35&theme=transparent&hide_border=true](https://streak-stats.demolab.com?user=sandeshkhatribct35\&theme=transparent\&hide_border=true)"     alt="GitHub Contribution Streak"   /> \</p>
+
+---
+
+## Contribution Activity
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35&theme=github-compact&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35\&theme=github-compact\&hide_border=true\&area=true)"
+&#x20;   alt="GitHub Contribution Activity Graph"
+&#x20; />
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Learning by building. Improving through consistency.\</i>
+\</p>
