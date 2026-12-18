@@ -1,39 +1,39 @@
-<h1 align="center">Hi, I'm Sandesh 👋</h1>
+<h1 align="center">Hi, I'm Sandesh</h1>
 
 <h3 align="center">
 Computer Engineering Student | Software Developer
 </h3>
 
 <p align="center">
-Building practical software, exploring backend engineering, and learning through real-world projects.
+Building practical software, exploring backend engineering, and developing solutions through hands-on experience.
 </p>
 
 ---
 
 ## About Me
 
-I'm a Computer Engineering student at IOE, Tribhuvan University, interested in software engineering and backend development.
+I'm a Computer Engineering student at IOE, Tribhuvan University, with an interest in software engineering and backend development.
 
-I enjoy understanding how systems work, designing APIs, working with databases, and building software that solves practical problems.
+My interests include designing APIs, working with relational databases, understanding system architecture, and building reliable software for practical applications.
 
-- 🎓 Computer Engineering student at **IOE, Tribhuvan University**
-- 💻 Interested in backend development and software engineering
-- 🐍 Working with **Python**, Django, and FastAPI
-- 🗄️ Exploring **PostgreSQL** and database design
-- 🐧 Working with **Linux**, Docker, and Git
-- 🌱 Continuously learning and improving through practical projects
+- Computer Engineering student at **IOE, Tribhuvan University**
+- Interested in backend engineering and software development
+- Working with **Python, Django, and FastAPI**
+- Exploring **PostgreSQL** and database design
+- Experienced with **Linux, Docker, and Git**
+- Continuously developing technical skills through practical projects
 
 ---
 
-## Tech Stack
+## Technical Skills
 
-**Languages**
+**Programming Languages**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,java,clojure,js,ts" />
 </p>
 
-**Frameworks & Tools**
+**Frameworks, Databases & Tools**
 
 <p>
   <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode" />
@@ -45,19 +45,19 @@ I enjoy understanding how systems work, designing APIs, working with databases, 
 
 ### Secondhand Inventory
 
-A laptop and computer buyback management application designed to simplify customer acquisition and inventory workflows.
+A laptop and computer buyback management application designed to streamline customer acquisition and inventory workflows.
 
 - Developed the customer-facing device submission experience.
-- Built frontend interfaces using React and TypeScript.
-- Collaborated with backend development and API integration.
+- Built responsive frontend interfaces using React and TypeScript.
+- Collaborated on backend integration and API communication.
 
 **Technologies:** React · TypeScript · FastAPI · PostgreSQL
 
-[View Repository →](https://github.com/digitalpartnernp/secondhand-inventory)
+[View Repository](https://github.com/digitalpartnernp/secondhand-inventory)
 
 ---
 
-## GitHub Overview
+## GitHub Statistics
 
 <p align="center">
   <img
