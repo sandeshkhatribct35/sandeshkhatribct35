@@ -3,96 +3,85 @@
 <h3 align="center">Computer Engineering Student | Software Developer</h3>
 
 <p align="center">
-  Building practical software and exploring backend engineering.
+  Building practical software, exploring backend engineering, and learning through projects.
+</p>
+
+<p align="center">
+  <a href="https://github.com/sandeshkhatribct35">
+    <img src="https://img.shields.io/badge/GitHub-sandeshkhatribct35-181717?style=flat&logo=github" alt="GitHub Profile" />
+  </a>
 </p>
 
 ---
 
 ## About Me
 
-I'm a Computer Engineering student at IOE, Tribhuvan University, interested in software engineering and backend development.
+I'm a Computer Engineering student at **IOE, Tribhuvan University**, interested in software engineering and backend development.
 
-I enjoy designing APIs, working with databases, understanding system architecture, and building software that solves practical problems.
+I enjoy understanding how applications work behind the scenes, designing APIs, working with databases, and building practical solutions.
 
-- Computer Engineering student at **IOE, Tribhuvan University**
-- Interested in backend engineering and software development
-- Working with **Python, Django, and FastAPI**
-- Exploring **PostgreSQL** and database design
-- Working with **Linux, Docker, and Git**
-- Continuously improving through practical projects
+- 🎓 Computer Engineering student at IOE, Tribhuvan University.
+- 💻 Interested in backend engineering and full-stack development.
+- 🐍 Working with Python, Django, and FastAPI.
+- 🗄️ Exploring PostgreSQL and database design.
+- 🐧 Comfortable working with Linux, Git, and Docker.
+- 📚 Continuously learning through hands-on projects.
 
 ---
 
-## Technical Skills
+## Tech Stack
 
-**Programming Languages**
+**Languages**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=python,java,clojure,js,ts" alt="Programming Languages" />
 </p>
 
 **Frameworks, Databases & Tools**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode" alt="Frameworks and Tools" />
 </p>
 
 ---
 
-## Selected Projects
+## Featured Project
 
 ### Secondhand Inventory
 
-A laptop and computer buyback management application designed to streamline customer acquisition and inventory workflows.
+A laptop and computer buyback management application designed to simplify device acquisition and inventory management.
 
-- Developed the customer-facing device submission experience.
-- Built responsive frontend interfaces using React and TypeScript.
-- Collaborated on backend integration and API communication.
+- Developed customer-facing device submission interfaces.
+- Built responsive frontend components using React and TypeScript.
+- Worked with API integration and backend communication.
+- Contributed to improving the device acquisition workflow.
 
-**Technologies:** React · TypeScript · FastAPI · PostgreSQL
+**Tech:** React · TypeScript · FastAPI · PostgreSQL
 
-[View Repository](https://github.com/digitalpartnernp/secondhand-inventory)
+[View Project Repository](https://github.com/digitalpartnernp/secondhand-inventory)
 
 ---
 
-## GitHub Statistics
+## GitHub Overview
 
 <p align="center">
   <img
-    width="49%"
+    width="48%"
     src="https://github-readme-stats.vercel.app/api?username=sandeshkhatribct35&show_icons=true&hide_border=true&theme=transparent"
     alt="GitHub Statistics"
   />
   <img
-    width="49%"
+    width="48%"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=sandeshkhatribct35&layout=compact&hide_border=true&theme=transparent"
     alt="Most Used Languages"
   />
 </p>
 
----
-
-## Contribution Streak
-
-<p align="center">
-  <a href="https://git.io/streak-stats">
-    <img
-      src="https://streak-stats.demolab.com/?user=sandeshkhatribct35&theme=default&hide_border=true"
-      alt="GitHub Contribution Streak"
-      width="60%"
-    />
-  </a>
-</p>
-
----
-
-## Contribution Activity
-
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=sandeshkhatribct35&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="GitHub Contribution Activity Graph"
+    width="60%"
+    src="https://streak-stats.demolab.com/?user=sandeshkhatribct35&theme=default&hide_border=true"
+    alt="GitHub Contribution Streak"
   />
 </p>
 
