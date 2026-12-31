@@ -37,7 +37,7 @@ I enjoy understanding how applications work behind the scenes, designing APIs, w
   <img src="https://skillicons.dev/icons?i=python,java,clojure,js,ts" alt="Programming Languages" />
 </p>
 
-**Frameworks, Databases & Tools**
+***Frameworks, Databases & Tools***
 
 <p>
   <img src="https://skillicons.dev/icons?i=django,fastapi,react,nodejs,postgres,docker,linux,git,github,vscode" alt="Frameworks and Tools" />
