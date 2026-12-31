@@ -16,7 +16,7 @@
 
 ## About Me
 
-I'm a Computer Engineering student at **IOE, Tribhuvan University**, interested in software engineering and backend development.
+I'm a Computer Engineering student at **IOE, Tribhuvan University**, interested in software engineering and backend development......
 
 I enjoy understanding how applications work behind the scenes, designing APIs, working with databases, and building practical solutions.
 
